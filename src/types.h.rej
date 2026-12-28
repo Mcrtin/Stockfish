@@ -1,0 +1,10 @@
+diff a/src/types.h b/src/types.h	(rejected hunks)
+@@ -114,7 +114,7 @@ constexpr int MAX_PLY   = 246;
+ 
+ // Ring of the StateInfos, everything that is needed to undo moves: it has to hold the
+ // search depth. The size must be a power of two.
+-constexpr int MAX_STATES = 512;
++constexpr int MAX_STATES = 256;
+ static_assert(MAX_STATES >= MAX_PLY + 10);
+ 
+ // The repetition history is a separate vector, see Position::repHist. The search must
